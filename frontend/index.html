@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Salesforce CRUD App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ============================= -->
+<!-- LOGIN PAGE -->
+<!-- ============================= -->
+
+<div id="loginPage" class="login-page">
+
+    <div class="login-card">
+
+        <h1>Salesforce CRUD App</h1>
+
+        <p>
+            Manage your Salesforce records from one place.
+        </p>
+
+        <button
+            id="loginBtn"
+            class="primary-btn"
+        >
+            Login with Salesforce
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ============================= -->
+<!-- DASHBOARD -->
+<!-- ============================= -->
+
+<div
+    id="dashboard"
+    class="hidden"
+>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div>
+
+            <h1>Salesforce CRUD</h1>
+
+            <p>
+                Salesforce Record Management
+            </p>
+
+        </div>
+
+
+        <button
+            id="logoutBtn"
+            class="logout-btn"
+        >
+            Logout
+        </button>
+
+    </header>
+
+
+
+    <main class="container">
+
+
+        <!-- ============================= -->
+        <!-- OBJECT SELECTION -->
+        <!-- ============================= -->
+
+        <section class="card">
+
+            <h2>Select Object</h2>
+
+            <select
+                id="objectSelect"
+                class="object-select"
+            >
+
+                <option value="Account">
+                    Account
+                </option>
+
+                <option value="Opportunity">
+                    Opportunity
+                </option>
+
+                <option value="Lead">
+                    Lead
+                </option>
+
+                <option value="Contact">
+                    Contact
+                </option>
+
+                <option value="Case">
+                    Case
+                </option>
+
+            </select>
+
+        </section>
+
+
+
+        <!-- ============================= -->
+        <!-- CREATE -->
+        <!-- ============================= -->
+
+        <section class="card">
+
+            <div class="section-header">
+
+                <h2>
+                    Create Record
+                </h2>
+
+            </div>
+
+
+            <div
+                id="createFields"
+                class="form-grid"
+            >
+
+                <!-- Dynamic fields -->
+
+            </div>
+
+
+            <button
+                id="createBtn"
+                class="primary-btn"
+            >
+                + Create Record
+            </button>
+
+        </section>
+
+
+
+        <!-- ============================= -->
+        <!-- RECORDS -->
+        <!-- ============================= -->
+
+        <section class="card">
+
+            <div class="section-header">
+
+                <h2 id="recordsTitle">
+                    Records
+                </h2>
+
+
+                <button
+                    id="refreshBtn"
+                    class="refresh-btn"
+                >
+                    Refresh
+                </button>
+
+            </div>
+
+
+            <div id="recordsContainer">
+
+                <div class="loading">
+                    Loading records...
+                </div>
+
+            </div>
+
+
+            <div
+                id="scrollLoader"
+                class="scroll-loader"
+            >
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+</div>
+
+
+
+<!-- ============================= -->
+<!-- EDIT MODAL -->
+<!-- ============================= -->
+
+<div
+    id="editModal"
+    class="modal hidden"
+>
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2>
+                Edit Record
+            </h2>
+
+            <button
+                id="closeModalBtn"
+                class="close-btn"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            id="editFields"
+            class="form-grid"
+        >
+
+            <!-- Dynamic edit fields -->
+
+        </div>
+
+
+        <div class="modal-actions">
+
+            <button
+                id="saveEditBtn"
+                class="primary-btn"
+            >
+                Save Changes
+            </button>
+
+
+            <button
+                id="cancelEditBtn"
+                class="cancel-btn"
+                onclick="closeEditModal()"
+            >
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

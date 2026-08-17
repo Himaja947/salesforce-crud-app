@@ -1,0 +1,9 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+SALESFORCE_CLIENT_ID = os.getenv("SALESFORCE_CLIENT_ID")
+SALESFORCE_CLIENT_SECRET = os.getenv("SALESFORCE_CLIENT_SECRET")
+SALESFORCE_REDIRECT_URI = os.getenv("SALESFORCE_REDIRECT_URI")
+SALESFORCE_LOGIN_URL = os.getenv("SALESFORCE_LOGIN_URL")
