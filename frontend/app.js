@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://salesforce-crud-app-6da3.onrender.com";
 
 const OBJECTS = [
     "Account",
